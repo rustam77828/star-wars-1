@@ -27,7 +27,6 @@ const Main = () => {
                 <Friend friends={friends}/>
             </section>
             <section className="float-start w-75 m-3">
-                {/*<Paragrav/>*/}
             </section>
             <Paragrav/>
         </main>
